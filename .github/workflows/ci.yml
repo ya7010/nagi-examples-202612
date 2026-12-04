@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+
+      - name: nagi format --check
+        run: uv run nagi format --check
+      - name: nagi check
+        run: uv run nagi check
+      - name: tombi format --check
+        run: uv run tombi format --check
+      - name: tombi lint
+        run: uv run tombi lint
