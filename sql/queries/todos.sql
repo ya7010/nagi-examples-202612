@@ -10,7 +10,16 @@ RETURNING
   created_at;
 
 -- nagi: query getTodo
-SELECT id, title, done, due_date, created_at FROM todos WHERE id = :id;
+SELECT
+  id,
+  title,
+  done,
+  due_date,
+  created_at
+FROM
+  todos
+WHERE
+  id = :id;
 
 -- Every filter is optional: pass NULL (None) to skip it.
 -- nagi: query searchTodos
@@ -56,7 +65,15 @@ RETURNING
   created_at;
 
 -- nagi: query deleteTodo
-DELETE FROM todos WHERE id = :id RETURNING id;
+DELETE FROM todos
+WHERE
+  id = :id
+RETURNING
+  id;
 
 -- nagi: query countTodos
-SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE done) AS done FROM todos;
+SELECT
+  COUNT(*) AS total,
+  COUNT(*) FILTER (WHERE done) AS done
+FROM
+  todos;
