@@ -46,7 +46,11 @@ __all__ = [
 
 
 _COUNT_TODOS = """\
-SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE done) AS done FROM todos
+SELECT
+  COUNT(*) AS total,
+  COUNT(*) FILTER (WHERE done) AS done
+FROM
+  todos
 """
 
 _CREATE_TODO = """\
@@ -62,11 +66,24 @@ RETURNING
 """
 
 _DELETE_TODO = """\
-DELETE FROM todos WHERE id = %(id)s RETURNING id
+DELETE FROM todos
+WHERE
+  id = %(id)s
+RETURNING
+  id
 """
 
 _GET_TODO = """\
-SELECT id, title, done, due_date, created_at FROM todos WHERE id = %(id)s
+SELECT
+  id,
+  title,
+  done,
+  due_date,
+  created_at
+FROM
+  todos
+WHERE
+  id = %(id)s
 """
 
 _RENAME_TODO = """\
@@ -115,10 +132,13 @@ RETURNING
 """
 
 
-def count_todos(conn: Connection) -> CountTodosRow | None:
+def count_todos(conn: Connection) -> CountTodosRow:
     with conn.cursor(row_factory=class_row(CountTodosRow)) as cur:
         cur.execute(_COUNT_TODOS, {})
-        return cur.fetchone()
+        row = cur.fetchone()
+    if row is None:
+        raise RuntimeError("count_todos: expected exactly one row")
+    return row
 
 
 def create_todo(conn: Connection, title: str, *, due_date: date | None = None) -> Todo | None:
