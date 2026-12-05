@@ -11,7 +11,7 @@ todo = "todo_app.cli:main"
 [dependency-groups]
 dev = [
   # Pre-release from PyPI. The wheel is a native binary, so no source builds.
-  "nagi-sql==0.1.0a1",
+  "nagi-sql==0.1.0",
   "pytest>=8",
   "taskipy>=1.14",
   "tombi>=1.11.4",
