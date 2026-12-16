@@ -3,14 +3,10 @@
 [sources.app]
 dialect = "PostgreSQL"
 include = ["sql/**/*.sql"]
+parameter-style = ":name"
 connection = { database = "app" }
 migration = {
   include = ["sql/migrations/**/*.sql"],
-}
-lint = {
-  rules = {
-    allowed-parameter-styles = [":name"],
-  }
 }
 lineage = {
   output-files = ["build/lineage.json"],

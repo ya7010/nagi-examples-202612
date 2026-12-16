@@ -34,13 +34,13 @@ wheels = [
 
 [[package]]
 name = "nagi-sql"
-version = "0.1.0"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/5b/fc17ba98371186df264db0d4fc173ca5933ebfc181fd00a709924647abfd/nagi_sql-0.1.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:acbc728d1949e732a64f966dde1198cfe8a8f08cf082ec95dc5eb2cd142362d5", size = 38330641, upload-time = "2026-12-05T11:05:16.135Z" },
-    { url = "https://files.pythonhosted.org/packages/8f/f9/907a33c3d5c5de5def2e0a116e3cf94e8ad46df74b1112089dde1ee84e47/nagi_sql-0.1.0-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:d33abf64ea65bc894f5fea4ffa5ddc16a55311c471e3425483c8163a8b6e0e64", size = 39931303, upload-time = "2026-12-05T11:05:26.672Z" },
-    { url = "https://files.pythonhosted.org/packages/5c/bd/844d57135645b9efcd559bbc98555aed3141aef4d9911fe42dc9605ab5c5/nagi_sql-0.1.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:2b350460fcfab630004a9fd312451f3f0199a0b2e90446c83a0d786671dff5c4", size = 40032181, upload-time = "2026-12-05T11:05:37.846Z" },
-    { url = "https://files.pythonhosted.org/packages/47/30/1c3d3bae7ba0b3987643acbeecf5a824b8f7feb2405a35e2338510f639f9/nagi_sql-0.1.0-py3-none-win_amd64.whl", hash = "sha256:2c8bbd45ce2cfb0a9f2d030dc77f4fdb24439a0128eaa9ee87a40c8c1b1a89b7", size = 41210973, upload-time = "2026-12-05T11:05:53.508Z" },
+    { url = "https://files.pythonhosted.org/packages/77/75/a47cf7d2405192b01d19d16f165c96d44dae1aaa88c06db953d7103ee30f/nagi_sql-0.2.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:8c2686680ac2f8cb7d7a0f76ba7432c9c0168b6706a197dde701785d9e337375", size = 46718657, upload-time = "2026-12-16T02:07:04.229Z" },
+    { url = "https://files.pythonhosted.org/packages/75/06/dce608d0da3c9c633bd781ad4d6e4070fe7f768a0c60fcd6efa17cc5ccb7/nagi_sql-0.2.0-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:e861e3df1e8e91bbdab1c37dc5289bd2fc71b891dbac8d3abd08c5a18a6f53f0", size = 48947849, upload-time = "2026-12-16T02:07:17.151Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/53/ef2ebdf8d22deac9ce76de2b2012be77616e3fc2133b4c085c50083067bc/nagi_sql-0.2.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:196cace52418577430499f7f58c4ec182a9c795d1e671800f2a4cfd8ccde498e", size = 49125309, upload-time = "2026-12-16T02:07:30.007Z" },
+    { url = "https://files.pythonhosted.org/packages/81/e3/b9ff1f55e8482d7b8609f01a862ecbcf93a38bf8078985482e889fffaa0c/nagi_sql-0.2.0-py3-none-win_amd64.whl", hash = "sha256:7ae3f417abaac0436f6a1248d6d1eb19eedb10841ccaff63f35d90f453e7057a", size = 50507357, upload-time = "2026-12-16T02:07:42.831Z" },
 ]
 
 [[package]]
@@ -217,7 +217,7 @@ requires-dist = [{ name = "psycopg", extras = ["binary"], specifier = ">=3.2" }]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "nagi-sql", specifier = "==0.1.0" },
+    { name = "nagi-sql", specifier = "==0.2.0" },
     { name = "pytest", specifier = ">=8" },
     { name = "taskipy", specifier = ">=1.14" },
     { name = "tombi", specifier = ">=1.11.4" },
