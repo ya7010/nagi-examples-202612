@@ -1,6 +1,6 @@
 # nagi-examples-202612: python-postgres-todo
 
-A todo CLI whose PostgreSQL client is generated from `nagi lineage` (nagi-sql 0.1.0).
+A todo CLI whose PostgreSQL client is generated from `nagi lineage` (nagi-sql 0.2.0).
 
 ```sh
 uv sync
